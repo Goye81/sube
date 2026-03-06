@@ -1,0 +1,314 @@
+[
+    {
+        "id": 1,
+        "name": "flecha_blanca",
+        "type": "fbx",
+        "twin": 1,
+        "objectUrl": "flecha_blanca.fbx",
+        "rotation": 0.02,
+        "floating": false,
+        "text": null,
+        "fontSize": null,
+        "fontHeight": null,
+        "positionInScene": {
+            "z": 0,
+            "y": 1.3,
+            "x": 0
+        },
+        "boxGeometry": {
+            "z": 0.1,
+            "y": 0.1,
+            "x": 0.1
+        },
+        "boxRotation": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "boxPosition": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "textRotation": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "textPosition": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "groupRotation": {
+            "z": null,
+            "y": 1,
+            "x": null
+        },
+        "events": {
+            "type": "INTERACTION.CLICK",
+            "action": true,
+            "level": [2,4,6,8]
+        }
+    },
+    {
+        "id": 2,
+        "name": "flecha_blanca",
+        "type": "fbx",
+        "twin": 1,
+        "objectUrl": "flecha_blanca.fbx",
+        "rotation": 0.02,
+        "floating": false,
+        "text": null,
+        "fontSize": null,
+        "fontHeight": null,
+        "positionInScene": {
+            "z": 0,
+            "y": 1.3,
+            "x": 3
+        },
+        "boxGeometry": {
+            "z": 0.1,
+            "y": 0.1,
+            "x": 0.1
+        },
+        "boxRotation": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "boxPosition": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "textRotation": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "textPosition": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "groupRotation": {
+            "z": null,
+            "y": 1,
+            "x": null
+        },
+        "events": {
+            "type": "INTERACTION.CLICK",
+            "action": true,
+            "level": [1,3,5,7]
+        }
+    },
+    {
+        "id": 3,
+        "name": "pregunta",
+        "type": "fbx",
+        "twin": 1,
+        "objectUrl": "pregunta.fbx",
+        "rotation": 0.02,
+        "floating": false,
+        "text": null,
+        "fontSize": null,
+        "fontHeight": null,
+        "positionInScene": {
+            "z": 0,
+            "y": 0.3,
+            "x": 2.26
+        },
+        "boxGeometry": {
+            "x": 0.007,
+            "y": 0.007,
+            "z": 0.007
+        },
+        "boxRotation": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "boxPosition": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "textRotation": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "textPosition": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "groupRotation": {
+            "z": null,
+            "y": 1,
+            "x": null
+        },
+        "events": {
+            "type": "INTERACTION.CLICK",
+            "action": true,
+            "quiz": true
+        }
+    },
+    {
+        "id": 4,
+        "name": "pregunta",
+        "type": "fbx",
+        "twin": 1,
+        "objectUrl": "pregunta.fbx",
+        "rotation": 0.02,
+        "floating": false,
+        "text": null,
+        "fontSize": null,
+        "fontHeight": null,
+        "positionInScene": {
+            "z": -3.19,
+            "y": 0.3,
+            "x": 2.84
+        },
+        "boxGeometry": {
+            "x": 0.007,
+            "y": 0.007,
+            "z": 0.007
+        },
+        "boxRotation": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "boxPosition": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "textRotation": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "textPosition": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "groupRotation": {
+            "z": null,
+            "y": 1,
+            "x": null
+        },
+        "events": {
+            "type": "INTERACTION.CLICK",
+            "action": true,
+            "quiz": true
+        }
+    },
+    {
+        "id": 5,
+        "name": "pregunta",
+        "type": "fbx",
+        "twin": 1,
+        "objectUrl": "pregunta.fbx",
+        "rotation": 0.02,
+        "floating": false,
+        "text": null,
+        "fontSize": null,
+        "fontHeight": null,
+        "positionInScene": {
+            "z": -0.66,
+            "y": 0.3,
+            "x": 7.02
+        },
+        "boxGeometry": {
+            "x": 0.007,
+            "y": 0.007,
+            "z": 0.007
+        },
+        "boxRotation": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "boxPosition": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "textRotation": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "textPosition": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "groupRotation": {
+            "z": null,
+            "y": 1,
+            "x": null
+        },
+        "events": {
+            "type": "INTERACTION.CLICK",
+            "action": true,
+            "quiz": true
+        }
+    },
+    {
+        "id": 6,
+        "name": "pregunta",
+        "type": "fbx",
+        "twin": 1,
+        "objectUrl": "pregunta.fbx",
+        "rotation": 0.02,
+        "floating": false,
+        "text": null,
+        "fontSize": null,
+        "fontHeight": null,
+        "positionInScene": {
+            "z": 2.25,
+            "y": 0.3,
+            "x": 9.05
+        },
+        "boxGeometry": {
+            "x": 0.007,
+            "y": 0.007,
+            "z": 0.007
+        },
+        "boxRotation": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "boxPosition": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "textRotation": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "textPosition": {
+            "z": null,
+            "y": null,
+            "x": null
+        },
+        "groupRotation": {
+            "z": null,
+            "y": 1,
+            "x": null
+        },
+        "events": {
+            "type": "INTERACTION.CLICK",
+            "action": true,
+            "quiz": true
+        }
+    }
+]

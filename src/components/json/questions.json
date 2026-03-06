@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "title": "¿Cuál es la capital de Bizkaia?",
+        "description": "Fue fundada en 1300 por Diego López de Haro V “El Intruso”, Se\u00f1or de Bizkaia.\n El origen de la ciudad parece obedecer a su situación en un vado del río, \n en un enclave estratégico en el Camino de Santiago costero y punto de control \n de mercancías que circulaban desde Durango o Balmaseda hacia y desde la Ría. \n Hasta la década de los 90 era una ciudad industrial, con fama de ciudad oscura \n y llena de humos procedentes de sus múltiples fábricas. Con motivo de la \n reconversión industrial sufrió una profunda transformación pasando de ser una \n ciudad industrial a una de servicios.",
+        "answer": "Bilbao",
+        "choices": ["Gasteiz", "Bilbao", "Donosti", "Baiona"]
+    },
+    {
+        "id": 2,
+        "title": "¿Cuántos años cumplió Gestionet en 2021?",
+        "description": null,
+        "answer": "20",
+        "choices": ["10", "3", "20", "100"]
+    },
+    {
+        "id": 3,
+        "title": "¿Cuántos años cumplió Gestionet en 2021?",
+        "description": null,
+        "answer": "20",
+        "choices": ["10", "3", "20", "100"]
+    },
+    {
+        "id": 4,
+        "title": "¿Cuántos años cumplió Gestionet en 2021?",
+        "description": null,
+        "answer": "20",
+        "choices": ["10", "3", "20", "100"]
+    }
+]

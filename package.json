@@ -1,0 +1,88 @@
+{
+  "name": "sube",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "dev": "nodemon ./server/index.js",
+    "test:unit": "vue-cli-service test:unit",
+    "lint": "vue-cli-service lint",
+    "fetch-bundle": "cross-var curl https://static.matterport.com/showcase-sdk/bundle/3.1.80.4-0-gc3bde6e75f/showcase-bundle.zip -o bundle.zip --ssl-no-revoke",
+    "expand-bundle": "yarn decompress bundle.zip --out-dir=./public/bundle",
+    "install-bundle": "yarn fetch-bundle && yarn expand-bundle"
+  },
+  "dependencies": {
+    "@superviz/matterport-plugin": "^0.7.0",
+    "@superviz/sdk": "^3.2.3",
+    "core-js": "^3.8.3",
+    "cross-var": "^1.1.0",
+    "decompress-cli": "^2.0.0",
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0",
+    "socket.io": "^4.7.1",
+    "socket.io-client": "^4.7.1",
+    "three": "^0.151.3",
+    "three-mesh-ui": "^6.5.4",
+    "vue": "^3.2.13",
+    "vue-router": "^4.0.3",
+    "vue-template-compiler": "^2.7.14",
+    "vuex": "^4.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.12.16",
+    "@babel/eslint-parser": "^7.12.16",
+    "@vue/cli-plugin-babel": "~5.0.0",
+    "@vue/cli-plugin-eslint": "~5.0.0",
+    "@vue/cli-plugin-router": "~5.0.0",
+    "@vue/cli-plugin-unit-jest": "~5.0.0",
+    "@vue/cli-plugin-vuex": "~5.0.0",
+    "@vue/cli-service": "~5.0.0",
+    "@vue/eslint-config-airbnb": "^6.0.0",
+    "@vue/test-utils": "^2.0.0-0",
+    "@vue/vue3-jest": "^27.0.0-alpha.1",
+    "babel-jest": "^27.0.6",
+    "eslint": "^7.32.0",
+    "eslint-plugin-import": "^2.25.3",
+    "eslint-plugin-vue": "^8.0.3",
+    "eslint-plugin-vuejs-accessibility": "^1.1.0",
+    "jest": "^27.0.5",
+    "nodemon": "^2.0.22",
+    "sass": "^1.32.7",
+    "sass-loader": "^12.0.0"
+  },
+  "eslintConfig": {
+    "root": true,
+    "env": {
+      "node": true
+    },
+    "extends": [
+      "plugin:vue/vue3-essential",
+      "@vue/airbnb"
+    ],
+    "parserOptions": {
+      "parser": "@babel/eslint-parser"
+    },
+    "rules": {},
+    "overrides": [
+      {
+        "files": [
+          "**/__tests__/*.{j,t}s?(x)",
+          "**/tests/unit/**/*.spec.{j,t}s?(x)"
+        ],
+        "env": {
+          "jest": true
+        }
+      }
+    ]
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "jest": {
+    "preset": "@vue/cli-plugin-unit-jest"
+  }
+}
